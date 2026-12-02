@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Marwa Jewellery — Everyday gold, beautifully light</title>
+<meta name="description" content="Al Marwa Jewellery: lightweight gold earrings, necklaces, bangles and rings for everyday wear and special occasions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0e4b3b;--deep:#082a22;--cream:#fbf9f3;--sage:#e8ecd6;--lime:#f3f7c2;--gold:#b98d45;--ink:#14201c;--mute:#5d6b65;--line:#e3e1d8;
+--sans:'Hanken Grotesk',system-ui,sans-serif;--serif:'Instrument Serif',Georgia,serif;--r:20px;--pad:clamp(14px,2.4vw,32px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.page{max-width:1360px;margin:0 auto;padding:var(--pad)}
+.serif,h1,h2,h3{font-family:var(--serif);font-weight:400}
+em{font-style:italic}
+.ph{position:relative;overflow:hidden;background:linear-gradient(145deg,#d9dfc4,#bfc9a6)}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover .ph>img,.zoom:hover>img,.ph.zoom:hover>img{transform:scale(1.05)}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.3rem;border-radius:999px;font-size:.85rem;font-weight:500;border:0;cursor:pointer;font-family:inherit;transition:.3s}
+.pill.lime{background:var(--lime);color:var(--deep)}.pill.lime:hover{background:#fff}
+.pill.green{background:var(--green);color:#fff}.pill.green:hover{background:var(--deep)}
+.pill.sm{padding:.45rem .9rem;font-size:.75rem}
+.pill.out{border:1px solid var(--ink);background:none}.pill.out:hover{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{position:relative;border-radius:24px;overflow:hidden;min-height:min(82vh,680px);color:#fff;display:flex;flex-direction:column;justify-content:space-between;background:var(--deep)}
+.hero>.ph{position:absolute;inset:0;background:var(--deep)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,28,22,.88),rgba(6,28,22,.4) 55%,rgba(6,28,22,.08)),linear-gradient(0deg,rgba(6,28,22,.6),transparent 45%)}
+.hero>*:not(.ph){position:relative;z-index:2}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:24px 32px}
+.nav ul{display:flex;gap:1.8rem;list-style:none;font-size:.9rem}
+.nav ul a{opacity:.9;transition:.2s}.nav ul a:hover{opacity:1;color:var(--lime)}
+.logo{font-family:var(--serif);font-size:2rem;line-height:1;text-align:center}
+.nav .r{display:flex;justify-content:flex-end;align-items:center;gap:.7rem}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.1);color:#fff;cursor:pointer;font-size:1.1rem}
+.hero-body{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;padding:0 40px 40px;flex-wrap:wrap}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.4rem);line-height:1;max-width:11ch;margin-bottom:1.1rem}
+.hero p{max-width:27rem;font-size:1rem;opacity:.85;margin-bottom:1.6rem}
+.glass{width:230px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28)}
+.glass small{font-size:.8rem;line-height:1.35;display:block;opacity:.9}
+.glass b{font-family:var(--serif);font-weight:400;font-size:3rem;line-height:1.1;display:block;margin-top:.8rem}
+@media(max-width:820px){
+ .nav{grid-template-columns:auto 1fr auto;padding:18px}.nav ul{display:none}.nav .logo{text-align:left;font-size:1.7rem}.burger{display:block}
+ .nav .r .pill{display:none}
+ .nav ul.open{display:flex;flex-direction:column;position:absolute;top:70px;left:14px;right:14px;background:rgba(8,42,34,.96);padding:1.2rem 1.4rem;border-radius:16px;gap:1rem;z-index:5}
+ .hero-body{padding:0 20px 24px}.glass{display:none}
+}
+
+/* sections */
+.sec{padding-top:clamp(44px,7vw,84px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.head h2{font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.12;color:#2d3a35}
+.head h2 em{color:var(--ink)}
+.arrows{display:flex;gap:.5rem;align-items:center}
+.ar{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:1rem;transition:.25s}
+.ar:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.more{font-size:.9rem;display:inline-flex;gap:.4rem;border-bottom:1px solid var(--ink);padding-bottom:2px}
+
+/* rails */
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 clamp(236px,23.4%,320px);scroll-snap-align:start;border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}
+.card .ph{aspect-ratio:4/4.6;background:linear-gradient(160deg,#e6e6df,#cfd1c6)}
+.badge{position:absolute;top:12px;left:12px;z-index:2;font-family:var(--serif);font-style:italic;font-size:.9rem;padding:.15rem .8rem;border-radius:999px;background:rgba(255,255,255,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.8)}
+.card .t{padding:14px 16px 16px}
+.card h3{font-family:var(--sans);font-size:1rem;font-weight:500;line-height:1.35}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem}
+.card .row span{font-size:.8rem;color:var(--mute)}
+
+/* wide banner */
+.wide{position:relative;border-radius:24px;overflow:hidden;min-height:clamp(320px,46vw,520px);color:#fff;display:flex;align-items:flex-end}
+.wide>.ph{position:absolute;inset:0;background:var(--deep)}
+.wide::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,28,22,.8),rgba(6,28,22,.1) 60%)}
+.wide .in{position:relative;z-index:2;padding:clamp(22px,4vw,48px);max-width:44rem}
+.wide h2{font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.05;margin-bottom:.8rem}
+.wide p{opacity:.85;margin-bottom:1.3rem;max-width:30rem}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{position:relative;aspect-ratio:3/4;border-radius:var(--r);overflow:hidden;color:#fff;display:block}
+.tile .ph{position:absolute;inset:0;background:var(--deep)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,28,22,.75),transparent 55%)}
+.tile .c{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:16px;display:flex;flex-direction:column;gap:.55rem;align-items:flex-start}
+.tile small{font-size:.8rem;opacity:.85}.tile h3{font-size:1.7rem;line-height:1}
+@media(max-width:820px){.tiles{grid-template-columns:repeat(2,1fr)}}
+
+/* split */
+.split{display:grid;grid-template-columns:.8fr 1.4fr;gap:16px;margin-bottom:16px}
+.split.rev{grid-template-columns:1.4fr .8fr}
+.split .tx{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1rem}
+.split .tx h2{font-size:clamp(2rem,3.6vw,3rem);line-height:1}
+.split .tx p{color:var(--mute);font-size:.95rem;max-width:26rem}
+.split .ph{border-radius:var(--r);min-height:300px}
+@media(max-width:820px){.split,.split.rev{grid-template-columns:1fr}.split.rev .ph{order:-1}.split .ph{min-height:260px;order:-1}}
+
+/* gallery */
+.g{flex:0 0 clamp(150px,17%,210px);scroll-snap-align:start}
+.g .ph{aspect-ratio:3/3.6;border-radius:14px;background:var(--deep)}
+.g span{display:block;font-size:.8rem;color:var(--mute);margin-top:.5rem;line-height:1.3}
+
+/* steps */
+.sage{background:var(--sage);border-radius:24px;padding:clamp(24px,5vw,64px)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:#fff;border-radius:var(--r);padding:26px}
+.step b{font-family:var(--serif);font-weight:400;font-size:3.4rem;line-height:1;color:var(--gold)}
+.step h3{font-family:var(--sans);font-weight:600;font-size:1.05rem;margin:.8rem 0 .4rem}
+.step p{color:var(--mute);font-size:.93rem}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* statement */
+.state{text-align:center;max-width:860px;margin:0 auto;font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.3rem);line-height:1.5;color:#2d3a35}
+.state .ph{display:inline-block;vertical-align:middle;width:clamp(64px,9vw,104px);height:clamp(34px,4.6vw,52px);border-radius:999px;margin:0 .15em;position:relative;top:-.08em}
+.state em{color:var(--green)}
+.ctas{display:flex;gap:.8rem;justify-content:center;margin-top:2rem;flex-wrap:wrap}
+
+footer{background:var(--deep);color:rgba(255,255,255,.75);border-radius:24px;padding:clamp(28px,5vw,56px);margin-top:clamp(44px,7vw,84px);display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;font-size:.92rem}
+footer .logo{color:#fff;text-align:left;margin-bottom:.6rem}
+footer h4{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);margin-bottom:.8rem;font-weight:500}
+footer li{list-style:none;margin-bottom:.4rem}footer a:hover{color:var(--lime)}
+.copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(max-width:820px){footer{grid-template-columns:1fr}}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="ph" data-img="1620656798579-1984d9e87df7" data-w="1800" data-alt="Gold necklace worn at the neckline"></div>
+  <div class="nav">
+    <ul id="menu">
+      <li><a href="#shop">Shop</a></li><li><a href="#best">Bestsellers</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#about">About</a></li>
+    </ul>
+    <a href="#top" class="logo">Al Marwa</a>
+    <div class="r"><a class="pill lime sm ig" href="https://www.instagram.com/almarwa.jewellery/" target="_blank" rel="noopener">Enquire on Instagram</a><button class="burger" id="burger" aria-label="Menu">☰</button></div>
+  </div>
+  <div class="hero-body">
+    <div>
+      <h1>Everyday gold, <em>beautifully</em> light.</h1>
+      <p>Hoops, chains, bangles and rings designed to be worn daily and gifted proudly. Fine gold that feels as good as it looks.</p>
+      <a class="pill lime" href="#shop">Shop now →</a>
+    </div>
+    <div class="glass"><small>Lightweight designs for everyday, festive and gifting moments.</small><b>New in</b></div>
+  </div>
+</section>
+
+<!-- BESTSELLING RAIL -->
+<section class="sec" id="shop">
+  <div class="head rv">
+    <h2>Gold Essentials<br>Most-loved <em>Pieces</em></h2>
+    <div class="arrows"><a class="more" href="https://www.instagram.com/almarwa.jewellery/" target="_blank" rel="noopener">More on Instagram ↗</a>
+      <button class="ar" data-dir="-1" data-rail="r1" aria-label="Previous">←</button><button class="ar" data-dir="1" data-rail="r1" aria-label="Next">→</button></div>
+  </div>
+  <div class="rail" id="r1">
+    <article class="card zoom"><div class="ph" data-img="1701777892740-88419a701472" data-w="700" data-alt="Gold earrings"><span class="badge">New</span></div><div class="t"><h3>Gold earrings for every day</h3><div class="row"><span>Price on request</span><a class="pill green sm enq" href="#about">Enquire</a></div></div></article>
+    <article class="card zoom"><div class="ph" data-img="1780565336527-34922b59aa57" data-w="700" data-alt="Layered gold necklaces"><span class="badge">Everyday</span></div><div class="t"><h3>Layered chains &amp; pendants</h3><div class="row"><span>Price on request</span><a class="pill green sm enq" href="#about">Enquire</a></div></div></article>
+    <article class="card zoom"><div class="ph" data-img="1773929345739-94db8a4ccd0c" data-w="700" data-alt="Delicate gold pendant necklace"><span class="badge">Gift idea</span></div><div class="t"><h3>Delicate pendant necklace</h3><div class="row"><span>Price on request</span><a class="pill green sm enq" href="#about">Enquire</a></div></div></article>
+    <article class="card zoom"><div class="ph" data-img="1626784215013-13322cb0e471" data-w="700" data-alt="Gold beaded bracelets"><span class="badge">Classic</span></div><div class="t"><h3>Beaded gold bracelets</h3><div class="row"><span>Price on request</span><a class="pill green sm enq" href="#about">Enquire</a></div></div></article>
+    <article class="card zoom"><div class="ph" data-img="1617038260897-41a1f14a8ca0" data-w="700" data-alt="Gold ring"><span class="badge">Everyday</span></div><div class="t"><h3>Simple gold rings</h3><div class="row"><span>Price on request</span><a class="pill green sm enq" href="#about">Enquire</a></div></div></article>
+    <article class="card zoom"><div class="ph" data-img="1653227907864-560dce4c252d" data-w="700" data-alt="Red and gold earrings"><span class="badge">Festive</span></div><div class="t"><h3>Statement gold earrings</h3><div class="row"><span>Price on request</span><a class="pill green sm enq" href="#about">Enquire</a></div></div></article>
+  </div>
+</section>
+
+<!-- WIDE BANNER -->
+<section class="sec">
+  <div class="wide rv">
+    <div class="ph" data-img="1758995115857-2de1eb6283d0" data-w="1800" data-alt="Gold necklace and earrings on display stands"></div>
+    <div class="in"><h2>Gold you’ll actually <em>wear</em>, not save for later.</h2><p>Comfortable weights, considered details and designs that move easily from morning to evening.</p><a class="pill lime" href="#best">See the collections →</a></div>
+  </div>
+</section>
+
+<!-- CATEGORY TILES -->
+<section class="sec" id="best">
+  <div class="head rv"><h2>Shop by <em>category</em></h2></div>
+  <div class="tiles">
+    <a class="tile zoom rv" href="#about"><div class="ph" data-img="1701777892740-88419a701472" data-w="700" data-alt="Earrings"></div><div class="c"><small>Explore</small><h3><em>Earrings</em></h3><span class="pill lime sm">Shop →</span></div></a>
+    <a class="tile zoom rv" href="#about"><div class="ph" data-img="1771734065116-61e16b353ded" data-w="700" data-alt="Gold chain"></div><div class="c"><small>Explore</small><h3><em>Chains</em></h3><span class="pill lime sm">Shop →</span></div></a>
+    <a class="tile zoom rv" href="#about"><div class="ph" data-img="1626784215013-13322cb0e471" data-w="700" data-alt="Bracelets"></div><div class="c"><small>Explore</small><h3><em>Bangles</em></h3><span class="pill lime sm">Shop →</span></div></a>
+    <a class="tile zoom rv" href="#about"><div class="ph" data-img="1723802205505-2f88b2227718" data-w="700" data-alt="Rings"></div><div class="c"><small>Explore</small><h3><em>Rings</em></h3><span class="pill lime sm">Shop →</span></div></a>
+  </div>
+</section>
+
+<!-- SPLIT ROWS -->
+<section class="sec">
+  <div class="split rv">
+    <div class="tx"><h2>Best <em>sellers</em></h2><p>The pieces customers ask for again and again: light hoops, slim chains and everyday bangles that go with everything.</p><a class="pill green sm" href="#about">Enquire now</a></div>
+    <div class="ph zoom" data-img="1775021723698-b9afeaa084d1" data-w="1400" data-alt="Display shelves with jewellery"></div>
+  </div>
+  <div class="split rev rv">
+    <div class="ph zoom" data-img="1671644730555-916aa8d8157f" data-w="1400" data-alt="Close-up of earrings being worn"></div>
+    <div class="tx"><h2>New <em>arrivals</em></h2><p>Fresh designs land often. Follow us on Instagram to see them first and message us to reserve your favourite.</p><a class="pill green sm ig" href="https://www.instagram.com/almarwa.jewellery/" target="_blank" rel="noopener">See what’s new</a></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="head rv"><h2>Ideas &amp; inspiration <em>Gallery</em></h2>
+    <div class="arrows"><button class="ar" data-dir="-1" data-rail="r2" aria-label="Previous">←</button><button class="ar" data-dir="1" data-rail="r2" aria-label="Next">→</button></div></div>
+  <div class="rail" id="r2">
+    <div class="g zoom"><div class="ph" data-img="1601121141461-9d6647bca1ed" data-w="500" data-alt="Beaded necklace"></div><span>Beaded gold<br>necklace</span></div>
+    <div class="g zoom"><div class="ph" data-img="1611107683227-e9060eccd846" data-w="500" data-alt="Gold chain"></div><span>Classic gold<br>chain</span></div>
+    <div class="g zoom"><div class="ph" data-img="1623321673989-830eff0fd59f" data-w="500" data-alt="Heart charm"></div><span>Heart charm<br>on chain</span></div>
+    <div class="g zoom"><div class="ph" data-img="1569397288884-4d43d6738fbd" data-w="500" data-alt="Pendant necklace"></div><span>Pendant<br>necklace</span></div>
+    <div class="g zoom"><div class="ph" data-img="1783541507490-edb026e2a961" data-w="500" data-alt="Oval pendant necklace"></div><span>Oval pendant<br>necklace</span></div>
+    <div class="g zoom"><div class="ph" data-img="1608508644127-ba99d7732fee" data-w="500" data-alt="Gold rings"></div><span>Stackable<br>rings</span></div>
+    <div class="g zoom"><div class="ph" data-img="1589095053205-8fc842336f4a" data-w="500" data-alt="Beaded necklace"></div><span>Gold beaded<br>strand</span></div>
+  </div>
+</section>
+
+<!-- HOW TO ORDER -->
+<section class="sec" id="about">
+  <div class="sage rv">
+    <div class="head"><h2>Ordering is <em>simple</em></h2><p style="max-width:24rem;color:var(--mute);font-size:.95rem">No complicated checkout. Talk to us directly and we’ll help you choose.</p></div>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Pick what you like</h3><p>Browse here or on Instagram and note the design you love.</p></div>
+      <div class="step"><b>2</b><h3>Send us a message</h3><p>Tell us the piece, size and occasion. Ask anything you need to know.</p></div>
+      <div class="step"><b>3</b><h3>Confirm &amp; receive</h3><p>We’ll confirm availability and price, then arrange your order.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="sec">
+  <p class="state rv">Our promise is <span class="ph" data-img="1617038260897-41a1f14a8ca0" data-w="300" data-alt=""></span> <em>lightweight gold</em>, honest guidance and <span class="ph" data-img="1701777892740-88419a701472" data-w="300" data-alt=""></span> pieces made to be worn <em>every single day.</em></p>
+  <div class="ctas"><a class="pill green ig" href="https://www.instagram.com/almarwa.jewellery/" target="_blank" rel="noopener">Message on Instagram</a><a class="pill out" id="wa" href="#" target="_blank" rel="noopener">WhatsApp us</a></div>
+</section>
+
+<footer id="contact">
+  <div><div class="logo">Al Marwa</div><p>Lightweight gold jewellery for everyday and special occasions.</p></div>
+  <div><h4>Explore</h4><ul><li><a href="#shop">Shop</a></li><li><a href="#best">Categories</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#about">How to order</a></li></ul></div>
+  <div><h4>Connect</h4><ul><li><a href="https://www.instagram.com/almarwa.jewellery/" target="_blank" rel="noopener">Instagram · @almarwa.jewellery</a></li><li id="addr"></li></ul></div>
+  <div class="copy"><span>© <span id="yr"></span> Al Marwa Jewellery</span><span>Photos: Unsplash contributors · replace with your own product photos</span></div>
+</footer>
+</div>
+
+<script>
+/* ===== EDIT ME ===== */
+const CONTACT={whatsapp:"",address:""}; // e.g. whatsapp:"971500000000"
+/* Photos: change data-img on any element to an Unsplash photo ID or your own path/URL (e.g. "img/hoops.jpg") */
+/* =================== */
+const U=(s,w)=>/^(https?:|\.|\/)/.test(s)?s:`https://images.unsplash.com/photo-${s}?auto=format&fit=crop&w=${w}&q=75`;
+document.querySelectorAll('[data-img]').forEach(el=>{
+  const i=new Image();i.alt=el.dataset.alt||'';i.loading='lazy';i.decoding='async';
+  i.onerror=()=>i.remove();i.src=U(el.dataset.img,el.dataset.w||900);el.prepend(i);
+});
+document.querySelectorAll('.ar').forEach(b=>b.onclick=()=>{
+  const r=document.getElementById(b.dataset.rail);r.scrollBy({left:b.dataset.dir*r.clientWidth*.8,behavior:'smooth'});
+});
+const m=document.getElementById('menu');
+document.getElementById('burger').onclick=()=>m.classList.toggle('open');
+m.querySelectorAll('a').forEach(a=>a.onclick=()=>m.classList.remove('open'));
+const wa=document.getElementById('wa');
+CONTACT.whatsapp?wa.href='https://wa.me/'+CONTACT.whatsapp.replace(/\D/g,''):wa.style.display='none';
+if(CONTACT.address)document.getElementById('addr').textContent=CONTACT.address;
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+</script>
+</body>
+</html>
